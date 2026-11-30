@@ -248,10 +248,6 @@
         "translation": "/hardware/oplus/packages/Memc/res/values-%android_code%/%original_file_name%"
     },
     {
-        "source":      "/hardware/oplus/packages/Pen/res/values/strings.xml",
-        "translation": "/hardware/oplus/packages/Pen/res/values-%android_code%/%original_file_name%"
-    },
-    {
         "source":      "/hardware/oplus/packages/eSimSwitcher/res/values/strings.xml",
         "translation": "/hardware/oplus/packages/eSimSwitcher/res/values-%android_code%/%original_file_name%"
     },
