@@ -24,6 +24,10 @@
 
 "files": [
     {
+        "source":      "/device/lineage/atv/apps/RemoteButtons/res/values/strings.xml",
+        "translation": "/device/lineage/atv/apps/RemoteButtons/res/values-%android_code%/%original_file_name%"
+    },
+    {
         "source":      "/frameworks/base/packages/SystemUI/res/values/cm_strings.xml",
         "translation": "/frameworks/base/packages/SystemUI/res/values-%android_code%/%original_file_name%"
     },
@@ -274,10 +278,6 @@
     {
         "source":      "/hardware/xiaomi/packages/EsimSwitcher/res/values/strings.xml",
         "translation": "/hardware/xiaomi/packages/EsimSwitcher/res/values-%android_code%/%original_file_name%"
-    },
-    {
-        "source":      "/hardware/xiaomi/packages/RemoteButtons/res/values/strings.xml",
-        "translation": "/hardware/xiaomi/packages/RemoteButtons/res/values-%android_code%/%original_file_name%"
     },
     {
         "source":      "/packages/apps/ElmyraService/res/values/strings.xml",
