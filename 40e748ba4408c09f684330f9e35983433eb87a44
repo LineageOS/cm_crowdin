@@ -16,6 +16,23 @@
       "message": "Path is correct",
       "revId": "40e748ba4408c09f684330f9e35983433eb87a44",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af2cc088_d7e349f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T17:56:45Z",
+      "side": 1,
+      "message": "Needs rebase",
+      "revId": "40e748ba4408c09f684330f9e35983433eb87a44",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
